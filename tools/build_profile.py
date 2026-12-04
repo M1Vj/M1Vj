@@ -82,10 +82,10 @@ def stats_svg(theme,stats,mobile=False):
     for i,(value,label) in enumerate(values):
         x=32+i*(200 if mobile else 400)
         if i:groups.append(f'<path d="M{x-25} 24v82" stroke="{c["line"]}"/>')
-        groups.append(f'<text x="{x}" y="65" font-family="{FONT}" font-size="44" font-weight="700" fill="{c["ink"]}">{value}</text><text x="{x}" y="96" font-family="{FONT}" font-size="20" fill="{c["muted"]}">{label}</text>')
+        groups.append(f'<text x="{x}" y="65" font-family="{FONT}" font-size="44" font-weight="700" fill="{c["ink"]}">{html.escape(str(value))}</text><text x="{x}" y="96" font-family="{FONT}" font-size="20" fill="{c["muted"]}">{html.escape(str(label))}</text>')
     desc=', '.join(f'{v} {l.lower()}' for v,l in values)
     w,h=(600,132) if mobile else (1200,132)
-    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title"><title id="title">Public GitHub snapshot: {desc}. Updated {stats["retrieved_at"]}.</title><rect width="{w}" height="{h}" rx="12" fill="{c["bg"]}"/>{"".join(groups)}</svg>'
+    return f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{h}" viewBox="0 0 {w} {h}" role="img" aria-labelledby="title"><title id="title">Public GitHub snapshot: {html.escape(str(desc))}. Updated {html.escape(str(stats["retrieved_at"]))}.</title><rect width="{w}" height="{h}" rx="12" fill="{c["bg"]}"/>{"".join(groups)}</svg>'
 
 def stats_asset_name(theme,data,mobile=False):
     version=hashlib.sha256(stats_svg(theme,data,mobile).encode()).hexdigest()[:10]
@@ -160,16 +160,22 @@ def main():
     data=json.loads((ROOT/'sources-stats.json').read_text())
     assert data['login']=='M1Vj'
     ASSETS.mkdir(parents=True,exist_ok=True)
+    expected_stats=set()
     for theme in PALETTES:
         for mobile in [False,True]:
             for still in [False,True]:
                 name=f'hero-{theme}'+('-mobile' if mobile else '')+('-still' if still else '')+'.svg'
                 (ASSETS/name).write_text(hero(theme,mobile,still))
         for mobile in [False,True]:
-            (ASSETS/stats_asset_name(theme,data,mobile)).write_text(stats_svg(theme,data,mobile))
+            name=stats_asset_name(theme,data,mobile)
+            expected_stats.add(name)
+            (ASSETS/name).write_text(stats_svg(theme,data,mobile))
+    for stale in ASSETS.glob('stats-*.svg'):
+        if (stale.is_file() or stale.is_symlink()) and stale.name not in expected_stats:
+            stale.unlink()
     for still,name in [(False,'README.md'),(True,'PROFILE-STILL.md')]:
         intro='**Building useful AI tools.**\n\n'
-        date=f'<sub>Public GitHub snapshot · {data["retrieved_at"]}</sub>\n\n'
+        date=f'<sub>Public GitHub snapshot · {html.escape(str(data["retrieved_at"]))}</sub>\n\n'
         footer='\n[LinkedIn](https://www.linkedin.com/in/m1vj/) · [Repositories](https://github.com/M1Vj?tab=repositories)'
         if not still:footer+=' · [Still version](./PROFILE-STILL.md)'
         else:footer+=' · [Animated version](./README.md)'
