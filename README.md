@@ -23,7 +23,7 @@
 <details>
 <summary><b>Projects</b> — AI tools &amp; full-stack builds</summary>
 
-- **[HydraLab](https://github.com/M1Vj/HydraLab)** — My local research workbench for reading, citations, writing and research agents. Pre-release.
+- **[HydraLab](https://github.com/M1Vj/HydraLab)** — My local research workbench for reading, citations, writing and research agents. [v1.0.0 is available on PyPI](https://pypi.org/project/hydralab/1.0.0/).
 - **[VSU SmartMap](https://github.com/M1Vj/VSU-SmartMap)** — Campus navigation with Gemini-powered location chat. Started as a group project; now maintained solo. [Open map](https://vsumap.vercel.app/).
 - **[MathWiz Arena / centipede](https://github.com/M1Vj/centipede)** — Lead developer on a collaborative math competition platform.
 - **[Dormy](https://github.com/M1Vj/Dormy)** — My solo-built dormitory operations app. **UniDorm is a separate group project.**
