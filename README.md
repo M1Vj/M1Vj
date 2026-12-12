@@ -7,7 +7,7 @@
 
 I’m a computer science student at Visayas State University in Leyte, Philippines. I write mostly TypeScript and Python.
 
-If you’re visiting my campus, try [SmartMap](https://smartmap.m1vj.com/). You can look up a room, get walking directions and save campus information for when you lose signal. It started as a group project. I maintain it now.
+Visiting my campus? Open [SmartMap on the web](https://smartmap.m1vj.com/) or [get it on Google Play](https://play.google.com/store/apps/details?id=ph.edu.vsu.smartmap). You can look up a room, get walking directions and save campus information for when you lose signal. It started as a group project. I maintain it now.
 
 **[Portfolio](https://www.m1vj.com/)** · [LinkedIn](https://www.linkedin.com/in/m1vj/) · [Email me](mailto:vjmabansag1@gmail.com)
 
@@ -22,7 +22,7 @@ If you’re visiting my campus, try [SmartMap](https://smartmap.m1vj.com/). You 
 | [CodexSwap](https://github.com/M1Vj/CodexSwap) | Switch Codex accounts and check usage from the Mac menu bar. |
 | [VSUEE Skill](https://github.com/M1Vj/vsuee-skill) | Check assignments and deadlines from VSU’s online classroom without leaving the terminal. |
 
-During my AI4GOV internship, I worked on [SangkAI](https://sangkai.m1vj.com/). Our prototype lets residents report problems like broken streetlights and track what happens next. I helped design and test how AI groups similar reports for staff to review.
+**Kuya Dan Zabala** and I worked on [SangkAI](https://sangkai.m1vj.com/) during my internship at AI4GOV. Our prototype lets residents report problems like broken streetlights and track what happens next. I helped design and test how AI groups similar reports for staff to review.
 
 ## Research
 
