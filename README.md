@@ -1,8 +1,8 @@
 <picture>
   <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: dark)" srcset="./assets/leyte-night-c3e64d63f6.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/leyte-day-892c161c4b.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/leyte-day-49c007031d.png">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/leyte-night-dc5a8f4e25.gif">
-  <img src="./assets/leyte-day-abf2955963.gif" width="1280" alt="Kumusta! I’m VJ Mabansag. A pixel art view of the coast of Leyte.">
+  <img src="./assets/leyte-day-1c0615e066.gif" width="1280" alt="Kumusta! I’m VJ Mabansag. A pixel art view of the coast of Leyte.">
 </picture>
 
 I’m a computer science student at Visayas State University in Leyte, Philippines. I write mostly TypeScript and Python.

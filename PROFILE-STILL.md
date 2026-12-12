@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/leyte-night-c3e64d63f6.png">
-  <img src="./assets/leyte-day-892c161c4b.png" width="1280" alt="Kumusta! I’m VJ Mabansag. A pixel art view of the coast of Leyte.">
+  <img src="./assets/leyte-day-49c007031d.png" width="1280" alt="Kumusta! I’m VJ Mabansag. A pixel art view of the coast of Leyte.">
 </picture>
 
 I’m a computer science student at Visayas State University in Leyte, Philippines. I write mostly TypeScript and Python.
