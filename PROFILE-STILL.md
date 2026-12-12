@@ -1,57 +1,31 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/hero-dark-mobile-still.svg">
-  <source media="(max-width: 600px)" srcset="./assets/hero-light-mobile-still.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark-still.svg">
-  <img src="./assets/hero-light-still.svg" width="1200" alt="Vj Mabansag — Applied AI and full-stack development. Embeddings, transformers and AI agents.">
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/leyte-night-c3e64d63f6.png">
+  <img src="./assets/leyte-day-892c161c4b.png" width="1280" alt="Kumusta! I’m VJ Mabansag. A pixel art view of the coast of Leyte.">
 </picture>
 
-**Building useful AI tools.**
+I’m a computer science student at Visayas State University in Leyte, Philippines. I write mostly TypeScript and Python.
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/stats-dark-mobile-0f00354d9f.svg">
-  <source media="(max-width: 600px)" srcset="./assets/stats-light-mobile-9740bb8653.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/stats-dark-a224e022ce.svg">
-  <img src="./assets/stats-light-111ec1d251.svg" width="1200" alt="Public GitHub stats: 19 repositories, 15 stars, 6 languages.">
-</picture>
+If you’re visiting my campus, try [SmartMap](https://smartmap.m1vj.com/). You can look up a room, get walking directions and save campus information for when you lose signal. It started as a group project. I maintain it now.
 
-<sub>Public GitHub snapshot · 2026-10-25</sub>
+**[Portfolio](https://www.m1vj.com/)** · [LinkedIn](https://www.linkedin.com/in/m1vj/) · [Email me](mailto:vjmabansag1@gmail.com)
 
-<details>
-<summary><b>Projects</b> — AI tools &amp; full-stack builds</summary>
+## Projects
 
-- **[HydraLab](https://github.com/M1Vj/HydraLab)** — My local research workbench for reading, citations, writing and research agents. [v1.0.0 is available on PyPI](https://pypi.org/project/hydralab/1.0.0/).
-- **[VSU SmartMap](https://github.com/M1Vj/VSU-SmartMap)** — Campus navigation with Gemini-powered location chat. Started as a group project; now maintained solo. [Open map](https://vsumap.vercel.app/).
-- **[MathWiz Arena / centipede](https://github.com/M1Vj/centipede)** — Lead developer on a collaborative math competition platform.
-- **[Dormy](https://github.com/M1Vj/Dormy)** — My solo-built dormitory operations app. **UniDorm is a separate group project.**
-- **[CodexSwap](https://github.com/M1Vj/CodexSwap)** — Native macOS tooling. **[VSUEE skill](https://github.com/M1Vj/vsuee-skill)** — E-learning automation for AI agents.
+| Project | What you can do with it |
+| --- | --- |
+| [HydraLab](https://github.com/M1Vj/HydraLab) | Read papers, take notes and keep citations next to your draft. The project stays on your computer. |
+| [CitePulse](https://github.com/M1Vj/citepulse-mcp) | Check whether a paper’s title, authors and publication details match the reference you have. |
+| [MathWiz Arena](https://github.com/M1Vj/centipede) | Run a math contest, score answers and publish the results. I led development with a team. |
+| [Dormy](https://github.com/M1Vj/Dormy) | Manage rooms, payments and events. I built this for Molave Men’s Hall at VSU. |
+| [CodexSwap](https://github.com/M1Vj/CodexSwap) | Switch Codex accounts and check usage from the Mac menu bar. |
+| [VSUEE Skill](https://github.com/M1Vj/vsuee-skill) | Check assignments and deadlines from VSU’s online classroom without leaving the terminal. |
 
-</details>
+During my AI4GOV internship, I worked on [SangkAI](https://sangkai.m1vj.com/). Our prototype lets residents report problems like broken streetlights and track what happens next. I helped design and test how AI groups similar reports for staff to review.
 
-<details>
-<summary><b>Research</b> — embeddings, transformers &amp; evaluation</summary>
+## Research
 
-My undergraduate research compares passive AI-text detector scores on paired watermarked and unwatermarked Gemma responses, using Python analysis and reproducibility checks.
+Most multiple-choice tests give a model a list of answers. In [CANDID](https://github.com/M1Vj/candid), I’m studying what happens when the model has to come up with the options itself before choosing one.
 
-I focus on **embeddings, transformers, NLP, AI agents and evaluation**. Detector scores require careful interpretation.
+I also study how AI detectors score writing. One of my experiments compares pairs of responses from Gemma, one with a watermark and one without, to see how much the scores change.
 
-</details>
-
-<details>
-<summary><b>Toolbox</b> — Python, TypeScript &amp; beyond</summary>
-
-**Python · TypeScript · React / Next.js · FastAPI · PostgreSQL / Supabase · Git**
-
-</details>
-
-<details>
-<summary><b>About</b> — background &amp; opportunities</summary>
-
-I'm a **BS Computer Science student at Visayas State University**, Philippines, with expected completion in **July 2027**. My direction is **applied AI**, followed by **AI research** and **AI governance**.
-
-During my **AI4GOV internship**, I contributed with Pod B to **SangkAI**, a civic-feedback prototype. My work included AI workflows, prompts, fallback behavior, safety checks, testing and documentation. Staff review AI suggestions before decisions.
-
-Open to **early-career applied AI and software development opportunities**. [Connect on LinkedIn](https://www.linkedin.com/in/m1vj/).
-
-</details>
-
-[LinkedIn](https://www.linkedin.com/in/m1vj/) · [Repositories](https://github.com/M1Vj?tab=repositories) · [Animated version](./README.md)
+[SmartMap source](https://github.com/M1Vj/VSU-SmartMap) · [More projects](https://www.m1vj.com/#projects) · [All repositories](https://github.com/M1Vj?tab=repositories) · [Animated version](./README.md)
